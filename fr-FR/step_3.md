@@ -114,7 +114,7 @@ Stylise ton texte.
 
 Insère une image de la bibliothèque du projet de démarrage.
 
-[[[trinket-image-library]]]
+[[[rpfeditor-image-library]]]
 
 [[[web-alt-text]]]
 
