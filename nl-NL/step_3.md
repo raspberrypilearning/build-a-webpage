@@ -114,7 +114,7 @@ Stijl je tekst.
 
 Voeg een afbeelding toe uit de startprojectbibliotheek.
 
-[[[trinket-image-library]]]
+[[[rpfeditor-image-library]]]
 
 [[[web-alt-text]]]
 
